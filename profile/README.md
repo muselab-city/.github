@@ -16,3 +16,10 @@
 <p align="center">
   <a href="https://muselab.city/">muselab.city</a>
 </p>
+
+<p align="center">
+  <strong>Research Areas</strong><br>
+  <a href="https://github.com/search?q=org%3Amuselab-city%20topic%3Asensory&amp;type=repositories">Sensory</a> ·
+  <a href="https://github.com/search?q=org%3Amuselab-city%20topic%3Agreen-space&amp;type=repositories">Green Space</a> ·
+  <a href="https://github.com/search?q=org%3Amuselab-city%20topic%3Allm&amp;type=repositories">LLM</a>
+</p>
